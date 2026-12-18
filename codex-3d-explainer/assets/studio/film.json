@@ -1,0 +1,11 @@
+{
+  "fps":25, "background":"#83e9d8", "ink":"#132244", "bed":"ear-bed.m4a", "bedGain":1,
+  "scenes":[
+    {"id":"ear","seconds":4.16,"title":"耳机里，谁在唱歌？","caption":"动圈耳机里藏着一个迷你扬声器。"},
+    {"id":"explode","seconds":4.04,"title":"橙色的是音圈","caption":"拆开看，这圈细铜线叫音圈。"},
+    {"id":"driver","seconds":3.8,"title":"磁铁固定，音圈运动","caption":"变化的电流通过音圈，音圈在磁场里受力，来回运动。"},
+    {"id":"driver","seconds":3.64,"title":"音圈带动振膜","caption":"与音圈相连的振膜也跟着前后振动。"},
+    {"id":"wave","seconds":3.24,"title":"空气时密时疏","caption":"振膜推动空气，形成疏密变化。"},
+    {"id":"wave","seconds":3.36,"title":"声音传到耳朵","caption":"这些疏密变化传到耳朵里，你就听到了声音。"}
+  ]
+}

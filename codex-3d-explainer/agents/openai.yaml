@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 3D 科普工坊"
+  short_description: "从解说稿到三维演示，制作带运镜、字幕和声音的科普动画"
+  default_prompt: "用 $codex-3d-explainer 制作一条 22 秒的动圈耳机发声原理动画，导出 MP4、字幕和封面候选帧。"

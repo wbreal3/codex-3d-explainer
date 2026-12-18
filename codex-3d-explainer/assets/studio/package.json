@@ -1,0 +1,5 @@
+{
+  "name":"explainer-studio","version":"1.0.0","private":true,
+  "scripts":{"check":"node render.cjs check","render":"node render.cjs render"},
+  "dependencies":{"three":"0.160.1","gsap":"3.15.1","playwright-core":"1.66.1","esbuild":"0.28.2"}
+}

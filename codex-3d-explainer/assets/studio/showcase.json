@@ -1,0 +1,10 @@
+{
+  "fps":25,"background":"#b0dfff","ink":"#141e38",
+  "scenes":[
+    {"id":"toy","title":"机器人","seconds":1.6},
+    {"id":"plant","title":"机械联动","seconds":2.6,"bg":"#ffca8c"},
+    {"id":"domino","title":"连锁反应","seconds":2.8,"bg":"#96efd2"},
+    {"id":"laptop","title":"文件入场","seconds":3.2,"bg":"#d5b8ff"},
+    {"id":"rank","title":"排行榜","seconds":5.6,"bg":"#96d5ff"}
+  ]
+}
